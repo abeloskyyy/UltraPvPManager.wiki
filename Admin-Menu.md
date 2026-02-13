@@ -3,7 +3,7 @@
 The Staff Menu is a powerful GUI that allows administrators to manage every aspect of the Ultra PvP Manager plugin without typing complex commands.
 
 ## Accessing the Menu
-- **Command:** `/upvp menu`
+- **Command:** `/1v1 adminmenu`
 - **Permission:** `ultrapvp.admin.menu` (or `ultrapvp.admin`)
 
 ## Main Menu Overview
